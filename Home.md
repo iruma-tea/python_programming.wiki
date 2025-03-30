@@ -69,3 +69,8 @@ Welcome to the python_programming wiki!
 		}
 	}
     ```
+6. vscode プロジェクトのデフォルトPythonインタプリタを選択する
+   1. 「Ctrl + Shift + P」
+   2. Python: インタープリタを選択
+      1. →　プロジェクトのデフォルトインタープリタを選択
+   3. vscodeを再起動
