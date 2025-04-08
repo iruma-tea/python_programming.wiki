@@ -34,3 +34,77 @@ lambda 引数: 結果を返す処理
 ## ジェネレーターで反復可能な要素を生成する
 *ジェネレーター*は、イテレーターと同じ反復処理なのですが、要素を取り出すときにその都度、要素を生成していく。    
 ジェネレーターは通常の関数のようにdef定義してい、その中に*yield*を使って書いていく
+
+## リスト内包表記の書き方を知ろう
+- リストの内容表記    
+```Python
+t = (1, 2, 3, 4, 5)
+
+r = [i for i in t]
+
+print(r)
+# [1, 2, 3, 4, 5]
+
+
+r = [i for i in t if i % 2 == 0]
+print(r)
+# [2, 4]
+
+```
+
+- 辞書内包表記
+```Python
+w = ['mon', 'tue', 'wed']
+f = ['coffee', 'milk', 'water']
+
+d = {x: y for x, y in zip(w, f)}
+
+print(d)
+# {'mon': 'coffee', 'tue': 'milk', 'wed': 'water'}
+```
+
+- 集合内包表記
+```Python
+s = {i for i in range(10)}
+print(s)
+# {0, 1, 2, 3, 4, 5, 6, 7, 8, 9}
+```
+
+- ジェネレーター内包表記
+```Python
+g = (i for i in range(10))
+print(type(g))
+print(next(g))
+print(next(g))
+print(next(g))
+print(next(g))
+print(next(g))
+print(next(g))
+print(next(g))
+print(next(g))
+print(next(g))
+print(next(g))
+
+# <class 'generator'>
+# 0
+# 1
+# 2
+# 3
+# 4
+# 5
+# 6
+# 7
+# 8
+# 9
+```
+
+## 変数の有効範囲
+
+- グローバル変数
+  - 同じスクリプト(ファイル)の範囲内であれば、呼び出し可能。
+  - 関数の中から参照することも可能。
+  - 関数内からグローバル変数を書き換える場合、globalをつけて変数を宣言する。
+- ローカル変数を出力する
+  - 関数内のローカル変数を出力するlocals()という関数を使用する。
+- グローバル変数を出力する
+  - グローバル変数を出力する場合はglobals()という関数を使用する。
