@@ -33,3 +33,10 @@ PythonのWebフレームワークには、*Django*や*Pyramid*がある。ここ
 
 - flask
   - pip install flask
+
+## 11.4. Webスクレイピングしてみよう
+*BeautifulSoup*というライブラリを使って、Webページのタグなどを解析して内容を取得するWebスクレイピングをやってみる。    
+
+- BeautifulSoupのインストール
+  - pip install bs4
+  - pip install lxml
