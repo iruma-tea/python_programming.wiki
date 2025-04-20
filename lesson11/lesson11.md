@@ -21,3 +21,15 @@ JSON形式のファイルを扱う場合、標準ライブラリの*json*をイ�
 |POST|データの新規登録|
 |PUT|データの更新|
 |DELETE|データの削除|
+
+- urllib
+  - 標準ライブライ
+- requests
+  - サードパーティのライブラリ
+  - pip install requests
+
+## 11.3. PythonでWebサーバーを作ろう
+PythonのWebフレームワークには、*Django*や*Pyramid*がある。ここでは*Flask*を例に学習する。
+
+- flask
+  - pip install flask
