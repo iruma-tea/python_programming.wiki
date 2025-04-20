@@ -9,6 +9,11 @@
 ### 12.1.1 マルチスレッド
 - *threading*をインポートする
 - スレッドを区別するために*threading.current_thread().name*で現在のスレッドの名前を表示する
+- ロック(*threading.Lock*)
+  - *acquire*
+  - *release*
+    - *acquire*が実行されて*release*が完了するまでの間、他のスレッドは処理を実行せず、待機する状態になる。
+    - *with*を使用して書くと、*acquire*,*release*を書く必要なし。
 
 ## 12.2. マルチプロセスによる並列化
 
