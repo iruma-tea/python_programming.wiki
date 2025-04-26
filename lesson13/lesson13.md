@@ -8,6 +8,7 @@
 - pip install num
 
 ## 13.3. pandasで表形式のデータを扱う
+- pip install pandas
 
 ## 13.4. mathplotlibでグラフを描画する
 
