@@ -10,7 +10,8 @@
 ## 13.3. pandasで表形式のデータを扱う
 - pip install pandas
 
-## 13.4. mathplotlibでグラフを描画する
+## 13.4. matplotlibでグラフを描画する
+- pip install matplotlib
 
 ## 13.5. scikit-learnで機械学習を行う
 
